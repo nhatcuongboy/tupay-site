@@ -33,7 +33,8 @@ section{background:var(--card);border:1px solid var(--line);border-radius:16px;p
 <p>Tupay không chứa quảng cáo, không dùng công cụ phân tích (analytics), không theo dõi (tracking) và không tích hợp SDK của bên thứ ba để thu thập dữ liệu.</p>
 <h2>2. Quyền truy cập trên thiết bị</h2>
 <ul>
-<li><strong>Camera và thư viện ảnh</strong> (tuỳ chọn): chỉ dùng khi bạn chủ động đính kèm ảnh hoá đơn. Ảnh được sao chép vào bộ nhớ riêng của ứng dụng trên thiết bị.</li>
+<li><strong>Camera và thư viện ảnh</strong> (tuỳ chọn): chỉ dùng khi bạn chủ động đính kèm hoặc quét ảnh hoá đơn. Ảnh được sao chép vào bộ nhớ riêng của ứng dụng trên thiết bị. Khi quét, chữ trên hoá đơn được nhận dạng ngay trên thiết bị; ảnh không được tải lên đâu cả.</li>
+<li><strong>Face ID / vân tay</strong> (tuỳ chọn): chỉ dùng khi bạn bật khoá ứng dụng. Việc nhận dạng do hệ điều hành thực hiện; Tupay chỉ nhận kết quả khớp hay không và không bao giờ đọc được dữ liệu sinh trắc học. Mã PIN chỉ được lưu dưới dạng băm trên thiết bị.</li>
 <li><strong>Thông báo</strong> (tuỳ chọn): dùng để nhắc ghi chép hằng ngày và nhắc khoản nợ đến hạn. Thông báo được lên lịch ngay trên thiết bị.</li>
 <li><strong>Tệp</strong>: chỉ khi bạn chủ động xuất/nhập bản sao lưu, tệp CSV hoặc tệp chia sẻ nhóm.</li>
 </ul>
@@ -58,7 +59,8 @@ section{background:var(--card);border:1px solid var(--line);border-radius:16px;p
 <p>Tupay has no ads, no analytics, no tracking and no third-party SDKs that collect data.</p>
 <h2>2. Device permissions</h2>
 <ul>
-<li><strong>Camera and photo library</strong> (optional): used only when you attach a receipt. The image is copied into the app's private storage on your device.</li>
+<li><strong>Camera and photo library</strong> (optional): used only when you attach or scan a receipt. The image is copied into the app's private storage on your device. When scanning, the text is recognised on the device itself; the photo is never uploaded.</li>
+<li><strong>Face ID / fingerprint</strong> (optional): used only when you turn on App lock. Matching is done by the operating system; Tupay only learns whether it matched and never has access to biometric data. The PIN is stored only as a hash on the device.</li>
 <li><strong>Notifications</strong> (optional): daily logging reminders and debt due-date reminders, scheduled locally.</li>
 <li><strong>Files</strong>: only when you export or import a backup, CSV or shared group file.</li>
 </ul>
